@@ -39,6 +39,7 @@ btn.addEventListener("click", (e) => {
     namebox.innerHTML = ""
     tempbox.innerHTML = ""
     weatherbox.innerHTML = ""
+    feel.innerHTML = ""
     img.src = ""
 
 })
